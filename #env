@@ -1,0 +1,4 @@
+NEXT_PUBLIC_WALLETCONNECT_PROJECT_ID= ID gerado em https://dashboard.walletconnect.com/
+
+# Endereço do contrato na rede SEPOLIA
+NEXT_PUBLIC_FACTORY_ADDRESS=0x033f44AdF10B4F3B0898AaeBbD341Cc8E261A716

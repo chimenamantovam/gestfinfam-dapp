@@ -1,0 +1,15 @@
+# ===============================
+# Node / Next.js / TypeScript
+# ===============================
+
+# Node dependencies
+node_modules/
+
+# Build output
+.next/
+
+# Local environment
+.env
+
+# Editor directories and files
+.vscode/
